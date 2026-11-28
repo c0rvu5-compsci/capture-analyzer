@@ -1,7 +1,7 @@
 /dist contains an .exe file that is the intended run path of this project
 
 CAPTURE ANALYZER Report
-1. Summary
+1. Summary\n:
 The Network Capture Analyzer is a tool for analyzing Wireshark packet captures (.pcap / .pcapng). A user submits a capture and the program parses it, stores the results, and lets the user explore them: protocol breakdowns, top talkers, individual packets, heuristic anomaly checks, and side-by-side comparison of two captures. Analyses are saved, so past work can be searched, revisited, tagged, exported, and compared.
 The project began as a single command-line script and has grown into three layers: a Python core with a command-line menu, a FastAPI HTTP API, and a React + TypeScript + Tailwind web front end.
 2. Architecture
