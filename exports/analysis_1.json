@@ -1,0 +1,696 @@
+{
+  "capture": {
+    "id": 1,
+    "file_name": "capture.pcapng",
+    "file_path": "C:\\Users\\james\\OneDrive\\Desktop\\Fall 2026\\CSC 677\\Graduate Project\\capture.pcapng",
+    "sha256": "e065a9364da13147d06949e496f3b63933780da0e10fbe556053b6b10b194a54",
+    "analyzed_at": "2026-11-25T19:44:29",
+    "total_packets": 59,
+    "total_bytes": 10286,
+    "note": null
+  },
+  "tags": [],
+  "protocols": [
+    {
+      "protocol": "TLS",
+      "packets": 24,
+      "bytes": 4158
+    },
+    {
+      "protocol": "TCP",
+      "packets": 22,
+      "bytes": 4226
+    },
+    {
+      "protocol": "DNS",
+      "packets": 10,
+      "bytes": 1498
+    },
+    {
+      "protocol": "MDNS",
+      "packets": 2,
+      "bytes": 318
+    },
+    {
+      "protocol": "DATA",
+      "packets": 1,
+      "bytes": 86
+    }
+  ],
+  "findings": [],
+  "notes": [
+    "No TCP/UDP port data stored for this analysis, so scan checks were skipped (older analyses can be re-analyzed to enable them).",
+    "Capture is too short for burst detection."
+  ],
+  "packets": [
+    {
+      "number": 1,
+      "timestamp": "2026-11-25 18:32:43.829781",
+      "protocol": "DATA",
+      "source": "192.168.1.118",
+      "destination": "192.168.1.255",
+      "length": 86,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 2,
+      "timestamp": "2026-11-25 18:32:45.734117",
+      "protocol": "TLS",
+      "source": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "destination": "2603:1061:e:3::254",
+      "length": 75,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 3,
+      "timestamp": "2026-11-25 18:32:45.755520",
+      "protocol": "TCP",
+      "source": "2603:1061:e:3::254",
+      "destination": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "length": 86,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 4,
+      "timestamp": "2026-11-25 18:32:45.797357",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "18.233.232.98",
+      "length": 119,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 5,
+      "timestamp": "2026-11-25 18:32:45.821432",
+      "protocol": "TLS",
+      "source": "18.233.232.98",
+      "destination": "192.168.1.220",
+      "length": 132,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 6,
+      "timestamp": "2026-11-25 18:32:45.873738",
+      "protocol": "TCP",
+      "source": "192.168.1.220",
+      "destination": "18.233.232.98",
+      "length": 54,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 7,
+      "timestamp": "2026-11-25 18:32:45.935213",
+      "protocol": "TLS",
+      "source": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "destination": "2620:1ec:33:2::254",
+      "length": 75,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 8,
+      "timestamp": "2026-11-25 18:32:45.935217",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "74.151.238.96",
+      "length": 55,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 9,
+      "timestamp": "2026-11-25 18:32:45.956654",
+      "protocol": "TCP",
+      "source": "2620:1ec:33:2::254",
+      "destination": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "length": 86,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 10,
+      "timestamp": "2026-11-25 18:32:45.966834",
+      "protocol": "TCP",
+      "source": "74.151.238.96",
+      "destination": "192.168.1.220",
+      "length": 66,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 11,
+      "timestamp": "2026-11-25 18:32:46.166473",
+      "protocol": "TLS",
+      "source": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "destination": "2603:1063:2000:1::254",
+      "length": 75,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 12,
+      "timestamp": "2026-11-25 18:32:46.195074",
+      "protocol": "TCP",
+      "source": "2603:1063:2000:1::254",
+      "destination": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "length": 86,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 13,
+      "timestamp": "2026-11-25 18:32:46.197066",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "204.79.197.222",
+      "length": 55,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 14,
+      "timestamp": "2026-11-25 18:32:46.221539",
+      "protocol": "TCP",
+      "source": "204.79.197.222",
+      "destination": "192.168.1.220",
+      "length": 66,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 15,
+      "timestamp": "2026-11-25 18:32:48.127517",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "13.219.156.190",
+      "length": 85,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 16,
+      "timestamp": "2026-11-25 18:32:48.150521",
+      "protocol": "TLS",
+      "source": "162.159.136.234",
+      "destination": "192.168.1.220",
+      "length": 363,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 17,
+      "timestamp": "2026-11-25 18:32:48.155298",
+      "protocol": "TCP",
+      "source": "13.219.156.190",
+      "destination": "192.168.1.220",
+      "length": 54,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 18,
+      "timestamp": "2026-11-25 18:32:48.204737",
+      "protocol": "TCP",
+      "source": "192.168.1.220",
+      "destination": "162.159.136.234",
+      "length": 54,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 19,
+      "timestamp": "2026-11-25 18:32:48.949991",
+      "protocol": "MDNS",
+      "source": "192.168.1.241",
+      "destination": "224.0.0.251",
+      "length": 149,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 20,
+      "timestamp": "2026-11-25 18:32:48.950189",
+      "protocol": "MDNS",
+      "source": "fe80::82e:4dfb:26ad:76b1",
+      "destination": "ff02::fb",
+      "length": 169,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 21,
+      "timestamp": "2026-11-25 18:32:49.148427",
+      "protocol": "TLS",
+      "source": "162.159.136.234",
+      "destination": "192.168.1.220",
+      "length": 216,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 22,
+      "timestamp": "2026-11-25 18:32:49.166324",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "52.22.57.126",
+      "length": 55,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 23,
+      "timestamp": "2026-11-25 18:32:49.193615",
+      "protocol": "TCP",
+      "source": "52.22.57.126",
+      "destination": "192.168.1.220",
+      "length": 66,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 24,
+      "timestamp": "2026-11-25 18:32:49.197034",
+      "protocol": "TCP",
+      "source": "192.168.1.220",
+      "destination": "162.159.136.234",
+      "length": 54,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 25,
+      "timestamp": "2026-11-25 18:32:49.321043",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "13.219.156.190",
+      "length": 98,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 26,
+      "timestamp": "2026-11-25 18:32:49.345060",
+      "protocol": "TCP",
+      "source": "13.219.156.190",
+      "destination": "192.168.1.220",
+      "length": 54,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 27,
+      "timestamp": "2026-11-25 18:32:49.353391",
+      "protocol": "DNS",
+      "source": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "destination": "2603:6080:90f0:9050::1",
+      "length": 112,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 28,
+      "timestamp": "2026-11-25 18:32:49.353634",
+      "protocol": "DNS",
+      "source": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "destination": "2603:6080:90f0:9050::1",
+      "length": 112,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 29,
+      "timestamp": "2026-11-25 18:32:49.353796",
+      "protocol": "DNS",
+      "source": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "destination": "2603:6080:90f0:9050::1",
+      "length": 112,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 30,
+      "timestamp": "2026-11-25 18:32:49.354016",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "74.151.238.96",
+      "length": 173,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 31,
+      "timestamp": "2026-11-25 18:32:49.354068",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "74.151.238.96",
+      "length": 93,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 32,
+      "timestamp": "2026-11-25 18:32:49.354100",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "74.151.238.96",
+      "length": 1486,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 33,
+      "timestamp": "2026-11-25 18:32:49.354100",
+      "protocol": "TCP",
+      "source": "192.168.1.220",
+      "destination": "74.151.238.96",
+      "length": 1486,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 34,
+      "timestamp": "2026-11-25 18:32:49.354100",
+      "protocol": "TCP",
+      "source": "192.168.1.220",
+      "destination": "74.151.238.96",
+      "length": 1486,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 35,
+      "timestamp": "2026-11-25 18:32:49.354100",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "74.151.238.96",
+      "length": 365,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 36,
+      "timestamp": "2026-11-25 18:32:49.356108",
+      "protocol": "DNS",
+      "source": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "destination": "2603:6080:90f0:9050::1",
+      "length": 88,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 37,
+      "timestamp": "2026-11-25 18:32:49.356156",
+      "protocol": "DNS",
+      "source": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "destination": "2603:6080:90f0:9050::1",
+      "length": 88,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 38,
+      "timestamp": "2026-11-25 18:32:49.357972",
+      "protocol": "DNS",
+      "source": "2603:6080:90f0:9050::1",
+      "destination": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "length": 88,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 39,
+      "timestamp": "2026-11-25 18:32:49.359241",
+      "protocol": "DNS",
+      "source": "2603:6080:90f0:9050::1",
+      "destination": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "length": 88,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 40,
+      "timestamp": "2026-11-25 18:32:49.371228",
+      "protocol": "DNS",
+      "source": "2603:6080:90f0:9050::1",
+      "destination": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "length": 301,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 41,
+      "timestamp": "2026-11-25 18:32:49.371229",
+      "protocol": "DNS",
+      "source": "2603:6080:90f0:9050::1",
+      "destination": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "length": 232,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 42,
+      "timestamp": "2026-11-25 18:32:49.374415",
+      "protocol": "DNS",
+      "source": "2603:6080:90f0:9050::1",
+      "destination": "2603:6080:90f0:9050:8d9b:6429:9abf:a046",
+      "length": 277,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 43,
+      "timestamp": "2026-11-25 18:32:49.383161",
+      "protocol": "TCP",
+      "source": "74.151.238.96",
+      "destination": "192.168.1.220",
+      "length": 54,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 44,
+      "timestamp": "2026-11-25 18:32:49.384866",
+      "protocol": "TLS",
+      "source": "74.151.238.96",
+      "destination": "192.168.1.220",
+      "length": 93,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 45,
+      "timestamp": "2026-11-25 18:32:49.385611",
+      "protocol": "TCP",
+      "source": "74.151.238.96",
+      "destination": "192.168.1.220",
+      "length": 54,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 46,
+      "timestamp": "2026-11-25 18:32:49.431019",
+      "protocol": "TCP",
+      "source": "192.168.1.220",
+      "destination": "74.151.238.96",
+      "length": 54,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 47,
+      "timestamp": "2026-11-25 18:32:49.447010",
+      "protocol": "TCP",
+      "source": "74.151.238.96",
+      "destination": "192.168.1.220",
+      "length": 54,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 48,
+      "timestamp": "2026-11-25 18:32:49.454079",
+      "protocol": "TLS",
+      "source": "74.151.238.96",
+      "destination": "192.168.1.220",
+      "length": 153,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 49,
+      "timestamp": "2026-11-25 18:32:49.454682",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "74.151.238.96",
+      "length": 89,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 50,
+      "timestamp": "2026-11-25 18:32:49.523036",
+      "protocol": "TCP",
+      "source": "74.151.238.96",
+      "destination": "192.168.1.220",
+      "length": 60,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 51,
+      "timestamp": "2026-11-25 18:32:51.187446",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "140.82.113.21",
+      "length": 55,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 52,
+      "timestamp": "2026-11-25 18:32:51.208960",
+      "protocol": "TCP",
+      "source": "140.82.113.21",
+      "destination": "192.168.1.220",
+      "length": 66,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 53,
+      "timestamp": "2026-11-25 18:32:51.636917",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "75.101.219.119",
+      "length": 55,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 54,
+      "timestamp": "2026-11-25 18:32:51.668000",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "157.185.157.50",
+      "length": 55,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 55,
+      "timestamp": "2026-11-25 18:32:51.668020",
+      "protocol": "TCP",
+      "source": "75.101.219.119",
+      "destination": "192.168.1.220",
+      "length": 66,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 56,
+      "timestamp": "2026-11-25 18:32:51.712725",
+      "protocol": "TCP",
+      "source": "157.185.157.50",
+      "destination": "192.168.1.220",
+      "length": 54,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 57,
+      "timestamp": "2026-11-25 18:32:51.853829",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "75.101.219.119",
+      "length": 55,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 58,
+      "timestamp": "2026-11-25 18:32:51.880516",
+      "protocol": "TCP",
+      "source": "75.101.219.119",
+      "destination": "192.168.1.220",
+      "length": 66,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    },
+    {
+      "number": 59,
+      "timestamp": "2026-11-25 18:32:52.520522",
+      "protocol": "TLS",
+      "source": "192.168.1.220",
+      "destination": "44.223.178.49",
+      "length": 83,
+      "transport": null,
+      "src_port": null,
+      "dst_port": null
+    }
+  ]
+}
